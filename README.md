@@ -1,13 +1,19 @@
 # Hi, I'm Noah 👋
 
-I'm a senior backend engineer who builds APIs and billing systems for AI products. At [Creatify](https://creatify.ai), I worked on video generation, asset search, and subscription billing.
+I'm a product-minded full-stack engineer passionate about building AI products and growing SaaS businesses.
 
-Two problems I enjoy working on are making sure a retried video job never costs a customer twice and helping people discover a wider range of avatars without losing their best matches.
+At [Creatify](https://creatify.ai), I worked across product development, growth, and monetization, turning business ideas into scalable product experiences.
 
-**Languages** · Python and Go  
-**Tools** · Django, Celery, MySQL, Redis, OpenSearch, AWS
+- 🚀 **Monetization** — Pricing strategies, revenue growth, and product-led growth.
+- 🛠 **Full-stack Development** — Building products end to end, from user experience to infrastructure.
+- 🤖 **AI Products** — Exploring AI-native applications and agent-driven workflows.
+- 🌱 **Currently exploring** — Building and shipping AI products independently.
 
-🌏 Open to remote backend and full-stack roles.
+**Tech Stack**
+
+`Python` `Go` `TypeScript` `React` `Next.js` `Django` `MySQL` `Redis` `AWS`
+
+🌏 Open to remote opportunities and interesting collaborations.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/noah7t/noah7t/output/github-contribution-grid-snake-dark.svg">
